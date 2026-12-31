@@ -1,0 +1,28 @@
+# secrets
+.env
+.env.*
+*.pem
+*.key
+
+# installed packages and caches
+.venv
+__pycache__/
+*.pyc
+
+# built by the scripts: textures, ripple maps, car mesh cache
+tex/*
+!tex/scan/
+tex/scan/*
+!tex/scan/aerial_asphalt_01_Diffuse.jpg
+!tex/scan/asphalt_pit_lane_Diffuse.jpg
+!tex/scan/asphalt_pit_lane_Displacement.png
+!tex/scan/road_damaged_clean_Diffuse.jpg
+!tex/scan/hansaplatz.hdr
+
+# render output
+frames*/
+*.exr
+*.wav
+*.mp4
+*.log
+preview/st_*.png
